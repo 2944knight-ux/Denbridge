@@ -20,34 +20,273 @@
 <div class="trust"><div class="wrap trustin"><span><b>01</b> Discover products</span><span><b>02</b> Connect directly</span><span><b>03</b> Request quotations</span><span><b>04</b> Trade with clarity</span></div></div>
 <section id="categories"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Explore the marketplace</div><h2>All of agriculture, in one place.</h2><p>Browse across the agricultural value chain. Choose a category to filter marketplace examples.</p></div><a class="btn outline small" href="#marketplace">View marketplace →</a></div><div class="categories" id="categoryGrid"></div></div></section>
 <section class="market" id="marketplace"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Marketplace preview</div><h2>Find what you need.</h2><p>Search products and explore the kinds of listings DENBRIDGE is designed to support.</p></div><button class="btn primary small" data-open="buyer">Post a buyer request +</button></div><div class="market-tools"><div class="search"><input id="searchInput" type="search" placeholder="Search products, e.g. beans, avocado, milk…"></div><select id="locationFilter"><option value="">All locations</option><option>Kigali</option><option>Musanze</option><option>Huye</option><option>Rubavu</option><option>Nyagatare</option></select><select id="sortFilter"><option value="default">Sort: Featured</option><option value="name">Name A–Z</option></select></div><div class="products" id="productGrid"></div><p class="hero-note">Illustrative preview only. These are sample entries, not verified live offers. Real listings will appear after suppliers register and publish them.</p></div></section>
-<section id="how"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Simple connections</div><h2>How DENBRIDGE works.</h2><p>A straightforward marketplace that helps both sides find each other and start a conversation.</p></div></div><div class="how-grid"><article class="how-card"><div class="how-num">01</div><h3>Discover</h3><p>Buyers explore product listings, supplier profiles and agricultural services across categories.</p></article><article class="how-card"><div class="how-num">02</div><h3>Connect</h3><p>Buyers contact suppliers or post what they need, including quantity, location and quality requirements.</p></article><article class="how-card"><div class="how-num">03</div><h3>Agree directly</h3><p>Both parties discuss price, delivery, quality and payment directly. DENBRIDGE does not hold payments at launch.</p></article></div></div></section>
+<section id="account" hidden><div class="wrap"><div class="section-head"><div><div class="eyebrow">Your workspace</div><h2 id="accountHeading">Your DENBRIDGE account</h2><p id="accountDescription">Manage your marketplace activity.</p></div><button class="btn outline small" id="signOutButton" type="button">Sign out</button></div><div class="how-grid"><article class="how-card"><div class="how-num">✓</div><h3 id="accountName">Account</h3><p id="accountEmail"></p><p id="accountType"></p></article><article class="how-card" id="sellerTools" hidden><h3>Publish a product or service</h3><form id="listingForm" class="formgrid"><div class="field"><label for="listingTitle">Product / service name</label><input id="listingTitle" required maxlength="120"></div><div class="field"><label for="listingCategory">Category</label><select id="listingCategory" required></select></div><div class="field"><label for="listingQuantity">Quantity</label><input id="listingQuantity" type="number" min="0" step="0.01"></div><div class="field"><label for="listingUnit">Unit (kg, tonnes, crates…)</label><input id="listingUnit" maxlength="30"></div><div class="field"><label for="listingDistrict">District</label><input id="listingDistrict" maxlength="80"></div><div class="field"><label for="listingPrice">Price (RWF, optional)</label><input id="listingPrice" type="number" min="0" step="1"></div><div class="field"><label for="listingDescription">Description</label><textarea id="listingDescription" maxlength="1500"></textarea></div><button class="btn primary" type="submit">Publish listing</button></form></article><article class="how-card" id="buyerTools" hidden><h3>Post a buyer request</h3><form id="requestForm" class="formgrid"><div class="field"><label for="requestTitle">What do you need?</label><input id="requestTitle" required maxlength="120"></div><div class="field"><label for="requestCategory">Category</label><select id="requestCategory" required></select></div><div class="field"><label for="requestQuantity">Quantity</label><input id="requestQuantity" type="number" min="0" step="0.01"></div><div class="field"><label for="requestUnit">Unit</label><input id="requestUnit" maxlength="30"></div><div class="field"><label for="requestDistrict">Delivery / collection district</label><input id="requestDistrict" maxlength="80"></div><div class="field"><label for="requestDetails">Requirements</label><textarea id="requestDetails" maxlength="1500"></textarea></div><button class="btn primary" type="submit">Submit buyer request</button></form></article></div><p class="hero-note" id="accountFeedback" role="status"></p></div></section><section id="how"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Simple connections</div><h2>How DENBRIDGE works.</h2><p>A straightforward marketplace that helps both sides find each other and start a conversation.</p></div></div><div class="how-grid"><article class="how-card"><div class="how-num">01</div><h3>Discover</h3><p>Buyers explore product listings, supplier profiles and agricultural services across categories.</p></article><article class="how-card"><div class="how-num">02</div><h3>Connect</h3><p>Buyers contact suppliers or post what they need, including quantity, location and quality requirements.</p></article><article class="how-card"><div class="how-num">03</div><h3>Agree directly</h3><p>Both parties discuss price, delivery, quality and payment directly. DENBRIDGE does not hold payments at launch.</p></article></div></div></section>
 <section id="about"><div class="wrap"><div class="split"><div class="cta-card"><div><div class="eyebrow" style="color:#d7edc1">For producers and suppliers</div><h3>Take your products to a wider market.</h3><p>Create a business presence and make it easier for potential buyers to discover what you offer.</p></div><button class="btn light" data-open="supplier">Join DENBRIDGE →</button></div><div class="cta-card alt"><div><div class="eyebrow">For buyers and businesses</div><h3>Find the products your business needs.</h3><p>Tell suppliers what you need and start conversations to compare offers.</p></div><button class="btn primary" data-open="buyer">Post a buyer request →</button></div></div></div></section>
 </main>
 <footer class="footer"><div class="wrap"><div class="footer-grid"><div><a class="brand" href="#home"><span class="mark" style="background:#a8d66d;color:#123b27">D</span> DENBRIDGE</a><p>Connecting agricultural producers, suppliers and buyers. Built in Rwanda with an ambition to connect markets beyond borders.</p></div><div><h4>Explore</h4><div class="footer-links"><a href="#marketplace">Marketplace</a><a href="#categories">Product categories</a><a href="#how">How it works</a></div></div><div><h4>Get involved</h4><div class="footer-links"><a href="#" data-open="supplier">Become a supplier</a><a href="#" data-open="buyer">Become a buyer</a><a href="#about">About DENBRIDGE</a></div></div></div><div class="copyright"><span>© <span id="year"></span> DENBRIDGE. All rights reserved.</span><span>Independent Rwandan startup concept · Website preview</span></div></div></footer>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><div class="dialog-head"><h3 id="modalTitle">Join DENBRIDGE</h3><button class="close" id="closeModal" aria-label="Close">×</button></div><form id="joinForm" class="formgrid"><div class="field"><label for="role">I want to</label><select id="role" required><option value="Supplier">Sell products / offer services</option><option value="Buyer">Buy agricultural products</option><option value="Cooperative">Register a cooperative</option><option value="Processor">Register a processor</option><option value="Service provider">Offer agricultural services</option></select></div><div class="field"><label for="business">Business or personal name</label><input id="business" required placeholder="Your name or business name"></div><div class="field"><label for="contact">Phone or email</label><input id="contact" required placeholder="+250… or email address"></div><div class="field"><label for="district">District / location</label><input id="district" placeholder="e.g. Musanze"></div><div class="field"><label for="details">What products do you sell or need?</label><textarea id="details" placeholder="Tell us briefly about your products or requirements"></textarea></div><div class="notice">Prototype form: this demo does not send or store your details. Account registration and secure database storage will be connected in a later development step.</div><button class="btn primary" type="submit">Preview registration</button></form></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><div class="dialog-head"><h3 id="modalTitle">Create your DENBRIDGE account</h3><button class="close" id="closeModal" aria-label="Close">×</button></div><form id="joinForm" class="formgrid"><div class="field signup-only"><label for="role">Account type</label><select id="role" required><option value="Supplier">Supplier / Farmer</option><option value="Buyer">Buyer</option><option value="Cooperative">Cooperative</option><option value="Processor">Processor</option><option value="Service provider">Agricultural service provider</option></select></div><div class="field signup-only"><label for="business">Business or full name</label><input id="business" placeholder="Your name or registered business"></div><div class="field"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com"></div><div class="field"><label for="password">Password (at least 8 characters)</label><input id="password" type="password" autocomplete="new-password" minlength="8" required placeholder="Create a secure password"></div><div class="field signup-only"><label for="phone">Phone number</label><input id="phone" type="tel" placeholder="+250…"></div><div class="field signup-only"><label for="district">District / location</label><input id="district" placeholder="e.g. Musanze"></div><div class="field signup-only"><label for="details">Products or services / business description</label><textarea id="details" placeholder="Tell buyers what you offer, or tell us what you are looking for"></textarea></div><div class="notice" id="authNotice">Create an account to publish agricultural listings or post buyer requests. Buyers and suppliers agree on payment directly with each other.</div><button class="btn primary" id="authSubmit" type="submit">Create account</button><button class="btn outline" id="authModeButton" type="button">Already registered? Sign in</button></form></div></div>
 <div class="toast" id="toast" role="status"></div>
-<script>
-const categories=[['🌾','Crops & grains','Maize, beans, rice','Crops & grains'],['🥑','Fruits & vegetables','Fresh farm produce','Fruits & vegetables'],['☕','Coffee, tea & export','Export-oriented products','Coffee, tea & export'],['🐄','Livestock','Cattle, goats, poultry','Livestock'],['🥛','Animal products','Milk, eggs, honey, fish','Animal products'],['🚜','Inputs & equipment','Seeds, tools, machinery','Inputs & equipment'],['🥫','Processed products','Flour, juice, packaged foods','Processed products'],['🚚','Agricultural services','Transport, storage, expertise','Agricultural services']];
-const examples=[
-{name:'Maize grain',category:'Crops & grains',location:'Nyagatare',unit:'Illustrative listing',emoji:'🌽'},
-{name:'Common beans',category:'Crops & grains',location:'Huye',unit:'Illustrative listing',emoji:'🫘'},
-{name:'Fresh avocados',category:'Fruits & vegetables',location:'Musanze',unit:'Illustrative listing',emoji:'🥑'},
-{name:'Fresh tomatoes',category:'Fruits & vegetables',location:'Kigali',unit:'Illustrative listing',emoji:'🍅'},
-{name:'Arabica coffee',category:'Coffee, tea & export',location:'Huye',unit:'Illustrative listing',emoji:'☕'},
-{name:'Fresh milk',category:'Animal products',location:'Musanze',unit:'Illustrative listing',emoji:'🥛'},
-{name:'Free-range eggs',category:'Animal products',location:'Rubavu',unit:'Illustrative listing',emoji:'🥚'},
-{name:'Farm tools & inputs',category:'Inputs & equipment',location:'Kigali',unit:'Illustrative listing',emoji:'🧰'},
-{name:'Processed banana products',category:'Processed products',location:'Rubavu',unit:'Illustrative listing',emoji:'🍌'}
+
+<script type="module">
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2.120.1";
+
+const SUPABASE_URL = "https://dlykqrjpjkjrusshcpfv.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_QlvxCXwgPDrRTbDZ3nptaQ_bCJW3XoO";
+const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+
+const categories = [
+  ["🌾","Crops & grains","Maize, beans, rice","Crops & grains"],
+  ["🥑","Fruits & vegetables","Fresh farm produce","Fruits & vegetables"],
+  ["☕","Coffee, tea & export","Export-oriented products","Coffee, tea & export"],
+  ["🐄","Livestock","Cattle, goats, poultry","Livestock"],
+  ["🥛","Animal products","Milk, eggs, honey, fish","Animal products"],
+  ["🚜","Inputs & equipment","Seeds, tools, machinery","Inputs & equipment"],
+  ["🥫","Processed products","Flour, juice, packaged foods","Processed products"],
+  ["🚚","Agricultural services","Transport, storage, expertise","Agricultural services"]
 ];
-let activeCategory='';
-const categoryGrid=document.getElementById('categoryGrid'),productGrid=document.getElementById('productGrid');
-categoryGrid.innerHTML=categories.map(c=>'<button class="cat" data-category="'+c[3]+'"><span class="cat-icon">'+c[0]+'</span><span><b>'+c[1]+'</b><small>'+c[2]+'</small></span></button>').join('');
-function render(){let q=document.getElementById('searchInput').value.toLowerCase(),loc=document.getElementById('locationFilter').value,sort=document.getElementById('sortFilter').value;let rows=examples.filter(p=>(!activeCategory||p.category===activeCategory)&&(!loc||p.location===loc)&&(!q||(p.name+' '+p.category+' '+p.location).toLowerCase().includes(q)));if(sort==='name')rows.sort((a,b)=>a.name.localeCompare(b.name));productGrid.innerHTML=rows.length?rows.map(p=>'<article class="product"><div class="product-img"><span>'+p.emoji+'</span><span class="demo-tag">Example</span></div><div class="product-body"><h3>'+p.name+'</h3><div class="product-meta">'+p.category+' · '+p.location+'</div><div class="product-foot"><b>Contact for details</b><span>Sample entry</span></div></div></article>').join(''):'<div class="empty">No example listings match your search. Try another category or search term.</div>';}
-categoryGrid.addEventListener('click',e=>{let b=e.target.closest('[data-category]');if(!b)return;activeCategory=activeCategory===b.dataset.category?'':b.dataset.category;categoryGrid.querySelectorAll('.cat').forEach(x=>x.classList.toggle('active',x.dataset.category===activeCategory));render();document.getElementById('marketplace').scrollIntoView({behavior:'smooth'});});
-['searchInput','locationFilter','sortFilter'].forEach(id=>document.getElementById(id).addEventListener(id==='searchInput'?'input':'change',render));
-const modal=document.getElementById('modal'),role=document.getElementById('role');function openModal(kind){role.value=kind==='buyer'?'Buyer':'Supplier';document.getElementById('modalTitle').textContent=kind==='buyer'?'Join as a buyer':'Join as a supplier';modal.classList.add('open');document.getElementById('business').focus()}function closeModal(){modal.classList.remove('open')}
-document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();openModal(b.dataset.open)}));document.getElementById('closeModal').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-document.getElementById('joinForm').addEventListener('submit',e=>{e.preventDefault();closeModal();const t=document.getElementById('toast');t.textContent='Thank you! This is a preview. Registration will be activated when the database is connected.';t.classList.add('show');setTimeout(()=>t.classList.remove('show'),4200);e.target.reset()});
-document.getElementById('year').textContent=new Date().getFullYear();render();
+let activeCategory = "";
+let categoryRows = [];
+let currentUser = null;
+let currentProfile = null;
+let currentBusiness = null;
+const categoryGrid = document.getElementById("categoryGrid");
+const productGrid = document.getElementById("productGrid");
+const modal = document.getElementById("modal");
+const role = document.getElementById("role");
+const authForm = document.getElementById("joinForm");
+let authMode = "signup";
+
+function escapeHtml(value) {
+  return String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+}
+function toast(message) {
+  const t = document.getElementById("toast");
+  t.textContent = message;
+  t.classList.add("show");
+  window.setTimeout(() => t.classList.remove("show"), 4500);
+}
+function accountMessage(message) {
+  document.getElementById("accountFeedback").textContent = message;
+}
+function showModal(kind) {
+  authMode = "signup";
+  role.value = kind === "buyer" ? "Buyer" : "Supplier";
+  updateAuthMode();
+  modal.classList.add("open");
+  document.getElementById("email").focus();
+}
+function closeModal() { modal.classList.remove("open"); }
+function updateAuthMode() {
+  document.getElementById("modalTitle").textContent = authMode === "signup" ? "Create your DENBRIDGE account" : "Sign in to DENBRIDGE";
+  document.getElementById("authSubmit").textContent = authMode === "signup" ? "Create account" : "Sign in";
+  document.getElementById("authModeButton").textContent = authMode === "signup" ? "Already registered? Sign in" : "New to DENBRIDGE? Create account";
+  document.querySelectorAll(".signup-only").forEach(el => { el.hidden = authMode === "login"; });
+  ["role","business","phone","district","details"].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.required = authMode === "signup" && id === "role";
+  });
+  document.getElementById("password").autocomplete = authMode === "signup" ? "new-password" : "current-password";
+  document.getElementById("authNotice").textContent = authMode === "signup"
+    ? "Create an account to publish agricultural listings or post buyer requests. Payments are agreed directly between buyers and sellers."
+    : "Sign in to manage your DENBRIDGE marketplace activity.";
+}
+categoryGrid.innerHTML = categories.map(c => '<button class="cat" type="button" data-category="' + escapeHtml(c[3]) + '"><span class="cat-icon">' + c[0] + '</span><span><b>' + escapeHtml(c[1]) + '</b><small>' + escapeHtml(c[2]) + '</small></span></button>').join("");
+categoryGrid.addEventListener("click", event => {
+  const button = event.target.closest("[data-category]");
+  if (!button) return;
+  activeCategory = activeCategory === button.dataset.category ? "" : button.dataset.category;
+  categoryGrid.querySelectorAll(".cat").forEach(el => el.classList.toggle("active", el.dataset.category === activeCategory));
+  renderProducts();
+  document.getElementById("marketplace").scrollIntoView({behavior:"smooth"});
+});
+document.querySelectorAll("[data-open]").forEach(button => button.addEventListener("click", event => {
+  event.preventDefault();
+  showModal(button.dataset.open);
+}));
+document.getElementById("closeModal").addEventListener("click", closeModal);
+document.getElementById("authModeButton").addEventListener("click", () => {
+  authMode = authMode === "signup" ? "login" : "signup";
+  updateAuthMode();
+});
+modal.addEventListener("click", event => { if (event.target === modal) closeModal(); });
+document.addEventListener("keydown", event => { if (event.key === "Escape") closeModal(); });
+
+async function loadCategories() {
+  const {data,error} = await supabase.from("product_categories").select("id,name").order("name");
+  if (error) { console.error(error); return; }
+  categoryRows = data || [];
+  ["listingCategory","requestCategory"].forEach(id => {
+    const select = document.getElementById(id);
+    select.innerHTML = categoryRows.map(c => '<option value="' + c.id + '">' + escapeHtml(c.name) + '</option>').join("");
+  });
+}
+function renderProducts(rows) {
+  const filtered = (rows || []).filter(row => !activeCategory || (row.product_categories && row.product_categories.name === activeCategory));
+  if (!filtered.length) {
+    productGrid.innerHTML = '<div class="empty">No live listings have been published yet. Supplier listings will appear here when they are added. You can join DENBRIDGE to get started.</div>';
+    return;
+  }
+  productGrid.innerHTML = filtered.map(row => {
+    const business = row.businesses || {};
+    const details = [row.product_categories && row.product_categories.name, row.district].filter(Boolean).map(escapeHtml).join(" · ");
+    const price = row.price === null ? "Contact for price" : new Intl.NumberFormat("en-RW").format(Number(row.price)) + " " + escapeHtml(row.currency || "RWF");
+    const contact = business.phone ? '<a class="btn outline small" href="tel:' + escapeHtml(business.phone) + '">Contact supplier</a>' : '<span>Contact supplier</span>';
+    return '<article class="product"><div class="product-img"><span>🌱</span><span class="demo-tag">Live listing</span></div><div class="product-body"><h3>' + escapeHtml(row.title) + '</h3><div class="product-meta">' + details + '</div><p class="product-meta">' + escapeHtml(row.description || "") + '</p><div class="product-foot"><b>' + price + '</b>' + contact + '</div><div class="product-meta">' + escapeHtml(business.business_name || "DENBRIDGE supplier") + (row.quantity ? " · " + escapeHtml(row.quantity) + " " + escapeHtml(row.unit || "") : "") + '</div></div></article>';
+  }).join("");
+}
+let liveListings = [];
+async function loadProducts() {
+  const {data,error} = await supabase.from("product_listings")
+    .select("id,title,description,quantity,unit,district,price,currency,category_id,created_at,businesses(business_name,phone),product_categories(name)")
+    .eq("status","published").order("created_at",{ascending:false});
+  if (error) {
+    console.error(error);
+    productGrid.innerHTML = '<div class="empty">The marketplace is temporarily unable to load. Please refresh and try again.</div>';
+    return;
+  }
+  liveListings = data || [];
+  renderProducts(liveListings);
+}
+async function loadAccount() {
+  const {data:{user},error} = await supabase.auth.getUser();
+  if (error || !user) {
+    currentUser = null; currentProfile = null; currentBusiness = null;
+    document.getElementById("account").hidden = true;
+    return;
+  }
+  currentUser = user;
+  const profileResult = await supabase.from("profiles").select("full_name,account_type,phone").eq("id",user.id).maybeSingle();
+  currentProfile = profileResult.data || {full_name:user.user_metadata.full_name || "",account_type:user.user_metadata.account_type || "Buyer"};
+  const businessResult = await supabase.from("businesses").select("id,business_name,district,phone").eq("owner_id",user.id).maybeSingle();
+  currentBusiness = businessResult.data || null;
+  document.getElementById("account").hidden = false;
+  document.getElementById("accountName").textContent = currentBusiness ? currentBusiness.business_name : (currentProfile.full_name || "DENBRIDGE member");
+  document.getElementById("accountEmail").textContent = user.email || "";
+  document.getElementById("accountType").textContent = currentProfile.account_type || "Member";
+  const isSupplier = ["Supplier","Cooperative","Processor","Service provider"].includes(currentProfile.account_type);
+  document.getElementById("sellerTools").hidden = !isSupplier;
+  document.getElementById("buyerTools").hidden = isSupplier;
+  document.getElementById("accountHeading").textContent = isSupplier ? "Supplier workspace" : "Buyer workspace";
+  document.getElementById("accountDescription").textContent = isSupplier
+    ? "Publish products or agricultural services for buyers to discover."
+    : "Post what your business needs so suppliers can respond directly.";
+  if (isSupplier && !currentBusiness) accountMessage("Your business profile has not been created yet. Please contact DENBRIDGE support before publishing listings.");
+}
+authForm.addEventListener("submit", async event => {
+  event.preventDefault();
+  const submit = document.getElementById("authSubmit");
+  submit.disabled = true;
+  submit.textContent = authMode === "signup" ? "Creating account…" : "Signing in…";
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+  try {
+    if (authMode === "signup") {
+      const accountType = role.value;
+      const businessName = document.getElementById("business").value.trim();
+      if (accountType !== "Buyer" && !businessName) throw new Error("Please enter your business or cooperative name.");
+      const {data,error} = await supabase.auth.signUp({
+        email,password,
+        options:{data:{
+          full_name:businessName || email.split("@")[0],
+          account_type:accountType,
+          business_name:accountType === "Buyer" ? "" : businessName,
+          phone:document.getElementById("phone").value.trim(),
+          district:document.getElementById("district").value.trim(),
+          description:document.getElementById("details").value.trim()
+        }}
+      });
+      if (error) throw error;
+      authForm.reset();
+      closeModal();
+      if (data.session) {
+        await loadAccount();
+        toast("Your DENBRIDGE account is ready.");
+      } else {
+        toast("Account created. Check your email to confirm, then sign in.");
+      }
+    } else {
+      const {error} = await supabase.auth.signInWithPassword({email,password});
+      if (error) throw error;
+      authForm.reset();
+      closeModal();
+      await loadAccount();
+      toast("Welcome back to DENBRIDGE.");
+      document.getElementById("account").scrollIntoView({behavior:"smooth"});
+    }
+  } catch (error) {
+    document.getElementById("authNotice").textContent = error.message || "Something went wrong. Please try again.";
+  } finally {
+    submit.disabled = false;
+    updateAuthMode();
+  }
+});
+document.getElementById("signOutButton").addEventListener("click", async () => {
+  const {error} = await supabase.auth.signOut();
+  if (error) { accountMessage(error.message); return; }
+  await loadAccount();
+  toast("You have signed out.");
+});
+document.getElementById("listingForm").addEventListener("submit", async event => {
+  event.preventDefault();
+  if (!currentUser || !currentBusiness) { accountMessage("A supplier business profile is required before publishing."); return; }
+  const button = event.submitter;
+  if (button) button.disabled = true;
+  const payload = {
+    seller_id:currentUser.id,
+    business_id:currentBusiness.id,
+    category_id:document.getElementById("listingCategory").value,
+    title:document.getElementById("listingTitle").value.trim(),
+    description:document.getElementById("listingDescription").value.trim(),
+    quantity:document.getElementById("listingQuantity").value || null,
+    unit:document.getElementById("listingUnit").value.trim(),
+    district:document.getElementById("listingDistrict").value.trim() || currentBusiness.district,
+    price:document.getElementById("listingPrice").value || null,
+    status:"published"
+  };
+  const {error} = await supabase.from("product_listings").insert(payload);
+  if (button) button.disabled = false;
+  if (error) { accountMessage(error.message); return; }
+  event.target.reset();
+  accountMessage("Your listing is now published in the marketplace.");
+  await loadProducts();
+});
+document.getElementById("requestForm").addEventListener("submit", async event => {
+  event.preventDefault();
+  if (!currentUser) return;
+  const button = event.submitter;
+  if (button) button.disabled = true;
+  const {error} = await supabase.from("buyer_requests").insert({
+    buyer_id:currentUser.id,
+    title:document.getElementById("requestTitle").value.trim(),
+    category_id:document.getElementById("requestCategory").value,
+    quantity:document.getElementById("requestQuantity").value || null,
+    unit:document.getElementById("requestUnit").value.trim(),
+    district:document.getElementById("requestDistrict").value.trim(),
+    details:document.getElementById("requestDetails").value.trim()
+  });
+  if (button) button.disabled = false;
+  if (error) { accountMessage(error.message); return; }
+  event.target.reset();
+  accountMessage("Your buyer request has been saved privately to your account.");
+});
+["searchInput","locationFilter","sortFilter"].forEach(id => {
+  document.getElementById(id).addEventListener(id === "searchInput" ? "input" : "change", () => {
+    let rows = liveListings.slice();
+    const q = document.getElementById("searchInput").value.toLowerCase();
+    const location = document.getElementById("locationFilter").value;
+    if (q) rows = rows.filter(row => [row.title,row.description,row.district,row.product_categories && row.product_categories.name].join(" ").toLowerCase().includes(q));
+    if (location) rows = rows.filter(row => row.district === location);
+    if (document.getElementById("sortFilter").value === "name") rows.sort((a,b) => a.title.localeCompare(b.title));
+    renderProducts(rows);
+  });
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+await loadCategories();
+await loadProducts();
+await loadAccount();
+supabase.auth.onAuthStateChange((_event,session) => {
+  if (session) loadAccount();
+  else loadAccount();
+});
 </script>
 </body></html>
