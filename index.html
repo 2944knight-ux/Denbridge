@@ -284,9 +284,6 @@ document.getElementById("year").textContent = new Date().getFullYear();
 await loadCategories();
 await loadProducts();
 await loadAccount();
-supabase.auth.onAuthStateChange((_event,session) => {
-  if (session) loadAccount();
-  else loadAccount();
-});
+// Account state is loaded on page start and after explicit sign-in/sign-out actions.
 </script>
 </body></html>
